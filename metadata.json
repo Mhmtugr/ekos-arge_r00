@@ -1,0 +1,8 @@
+{
+  "name": "EKOS Ar-Ge Proje Takibi",
+  "description": "EKOS ELEKTRİK Enterprise Ar-Ge ve Test Yönetim Sistemi. PostgreSQL, Prisma, RBAC, AuditLog, Socket.io, ve Next/Nest mimarisi referanslı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
